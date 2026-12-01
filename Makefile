@@ -1,4 +1,4 @@
-VERSION=0.95
+VERSION=0.96
 
 GIT_SHA!=[ -d .git ] && \
 git rev-parse HEAD 2>/dev/null || \
