@@ -7128,7 +7128,7 @@ int main(int argc, char *argv[]) {
     }
 
     server.xdg_decoration_manager =
-        wlr_xdg_decoration_manager_v1_create(server.wl_display, 1);
+        wlr_xdg_decoration_manager_v1_create(server.wl_display);
     if (server.xdg_decoration_manager) {
         server.new_decoration.notify = server_new_decoration;
         wl_signal_add(&server.xdg_decoration_manager->events.new_toplevel_decoration, &server.new_decoration);

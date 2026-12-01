@@ -6,7 +6,7 @@ echo "unknown"
 
 CC?=cc
 PREFIX?=/usr/local
-PKGLIBS=pixman-1 wlroots-0.21 wayland-server xkbcommon libdrm cairo pangocairo xcb
+PKGLIBS=pixman-1 wlroots-0.20 wayland-server xkbcommon libdrm cairo pangocairo xcb
 CFLAGS+=-O3 -Wall -Wextra -Wno-unused-parameter -fno-strict-aliasing \
 `pkg-config --cflags ${PKGLIBS}` \
 -DVERSION=\"${VERSION}\" \

@@ -58,7 +58,7 @@ jobs:
           meson compile -C build
           sudo ninja -C build install
 
-          git clone https://gitlab.freedesktop.org/wlroots/wlroots.git
+          git clone https://gitlab.freedesktop.org/wlroots/wlroots.git --branch 0.20
           cd wlroots
           meson setup --prefix=/usr/local -Dlibdir=lib build
           meson compile -C build
